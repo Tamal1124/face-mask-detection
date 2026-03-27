@@ -1,0 +1,27 @@
+# ============================================
+# Face Mask Detection System - Dependencies
+# ============================================
+# Install all: pip install -r requirements.txt
+
+# Deep Learning & Model Training
+tensorflow>=2.10.0
+keras>=2.10.0
+
+# Computer Vision
+opencv-python>=4.7.0
+opencv-contrib-python>=4.7.0
+
+# Data Processing & Visualization
+numpy>=1.23.0
+matplotlib>=3.6.0
+scikit-learn>=1.2.0
+Pillow>=9.3.0
+
+# Image Augmentation
+imutils>=0.5.4
+
+# GUI Application
+streamlit>=1.28.0
+
+# Dataset Download (optional - can also download manually)
+kaggle>=1.5.0

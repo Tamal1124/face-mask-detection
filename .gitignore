@@ -1,0 +1,45 @@
+# ── Python ──
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# ── Virtual Environment ──
+venv/
+env/
+.venv/
+
+# ── Dataset (too large for GitHub) ──
+dataset/
+dataset_split/
+kaggle_download/
+
+# ── Trained Model (too large for GitHub) ──
+# Uncomment below if you want to include the model
+*.h5
+*.keras
+*.pb
+
+# ── Detection outputs ──
+detected_no_mask/
+saved_frame_*.jpg
+output_*.mp4
+
+# ── IDE / Editor ──
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ── OS files ──
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Misc ──
+*.log
+.env
